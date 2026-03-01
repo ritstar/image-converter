@@ -1,0 +1,11 @@
+venv*/
+__pycache__/
+*.heic
+*.jpeg
+*.png
+*.jpg
+*.bmp
+*.ico
+*.webp
+*.tiff
+.DS_Store
